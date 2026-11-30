@@ -17,18 +17,18 @@ export type ServicePageContent = {
 export const servicePages: ServicePageContent[] = [
   {
     "slug": "gold-jewelry",
-    "title": "Gold Jewelry Appraisal & Buying | AK Gold & Silver | Carrollton, TX",
+    "title": "Gold Jewelry Appraisal & Buying | AK Gold & Silver | Dallas, TX",
     "description": "Get professional gold jewelry appraisals & cash offers. Sell rings, necklaces, & more with confidence at AK Gold & Silver.",
-    "eyebrow": "Carrollton's Trusted Gold Wholesale Dealer",
+    "eyebrow": "Dallas's Trusted Gold Wholesale Dealer",
     "h1": "Gold Jewelry",
     "intro": [
-      "AK Gold & Silver provides professional gold jewelry appraisal and buying services in Carrollton, TX, for rings, necklaces, bracelets, earrings, and other gold pieces. We evaluate each item based on gold purity, weight, condition, and current market pricing to provide transparent valuations and a straightforward way to sell gold jewelry for cash."
+      "AK Gold & Silver provides professional gold jewelry appraisal and buying services in Dallas, TX, for rings, necklaces, bracelets, earrings, and other gold pieces. We evaluate each item based on gold purity, weight, condition, and current market pricing to provide transparent valuations and a straightforward way to sell gold jewelry for cash."
     ],
     "overview": {
       "h2": "Expert Gold Jewelry Exchange Services",
       "paragraphs": [
         "When you want to sell gold jewelry, knowing its actual market value is important. AK Gold & Silver carefully evaluates each piece for karat purity, weight, gold content, condition, and other factors that can affect its value, giving you a professional appraisal based on current gold prices.",
-        "Our Carrollton gold buyers provide a private, no-obligation experience for individuals, families, estates, and businesses. Whether you have a single piece of unwanted gold jewelry or an entire collection, you can receive a professional valuation, review your offer, and receive cash the same day if you decide to sell."
+        "Our Dallas gold buyers provide a private, no-obligation experience for individuals, families, estates, and businesses. Whether you have a single piece of unwanted gold jewelry or an entire collection, you can receive a professional valuation, review your offer, and receive cash the same day if you decide to sell."
       ],
       "cards": [
         {
@@ -41,7 +41,7 @@ export const servicePages: ServicePageContent[] = [
         },
         {
           "title": "Secure Transactions",
-          "text": "Discreet, no-obligation appraisals in Carrollton."
+          "text": "Discreet, no-obligation appraisals in Dallas."
         }
       ]
     },
@@ -73,7 +73,7 @@ export const servicePages: ServicePageContent[] = [
     "included": {
       "h2": "Comprehensive Gold Jewelry Exchange Solutions Tailored To You",
       "paragraphs": [
-        "From a single unwanted piece to an inherited jewelry collection, AK Gold & Silver provides personalized gold jewelry appraisals based on the individual items you bring in. Our Carrollton gold buyers evaluate your jewelry carefully and provide transparent pricing so you can understand its value and decide what to do next."
+        "From a single unwanted piece to an inherited jewelry collection, AK Gold & Silver provides personalized gold jewelry appraisals based on the individual items you bring in. Our Dallas gold buyers evaluate your jewelry carefully and provide transparent pricing so you can understand its value and decide what to do next."
       ],
       "items": [
         {
@@ -101,18 +101,18 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     "slug": "precious-metals---bullion",
-    "title": "Precious Metals & Bullion Exchange | AK Gold & Silver | Carrollton, TX",
+    "title": "Precious Metals & Bullion Exchange | AK Gold & Silver | Dallas, TX",
     "description": "Get competitive offers for gold & silver at AK Gold & Silver. Enjoy professional appraisals & same-day cash for your precious metals.",
-    "eyebrow": "Carrollton's Trusted Gold Wholesale Dealer",
+    "eyebrow": "Dallas's Trusted Gold Wholesale Dealer",
     "h1": "Precious Metals & Bullion",
     "intro": [
-      "AK Gold & Silver buys and professionally evaluates precious metals and bullion, including gold and silver bars, rounds, coins, and other investment-grade metals. Our Carrollton precious metals buyers use current market pricing and the metal's weight and purity to provide transparent valuations and competitive offers."
+      "AK Gold & Silver buys and professionally evaluates precious metals and bullion, including gold and silver bars, rounds, coins, and other investment-grade metals. Our Dallas precious metals buyers use current market pricing and the metal's weight and purity to provide transparent valuations and competitive offers."
     ],
     "overview": {
       "h2": "Expert Precious Metal & Bullion Exchange Services",
       "paragraphs": [
         "Precious metals can take many forms, from gold and silver bullion to investment coins, rounds, bars, and other valuable metal assets. AK Gold & Silver evaluates your items based on measurable factors such as metal type, purity, weight, and current market conditions to help you understand their true market value.",
-        "Whether you're selling a few pieces of bullion or evaluating a larger collection, our Carrollton office provides a private, professional setting for your appraisal. We offer no-obligation evaluations and transparent pricing, giving you the information you need before deciding whether to sell."
+        "Whether you're selling a few pieces of bullion or evaluating a larger collection, our Carrollton and Highland Village locations provide a private, professional setting for your appraisal. We offer no-obligation evaluations and transparent pricing, giving you the information you need before deciding whether to sell."
       ],
       "cards": [
         {
@@ -125,7 +125,7 @@ export const servicePages: ServicePageContent[] = [
         },
         {
           "title": "Private Appraisals",
-          "text": "Professional, no-obligation service in Carrollton."
+          "text": "Professional, no-obligation service in Dallas."
         }
       ]
     },
@@ -185,9 +185,9 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     "slug": "sterling-silver-sets",
-    "title": "Sterling Silver Sets | AK Gold & Silver | Carrollton, TX",
+    "title": "Sterling Silver Sets | AK Gold & Silver | Dallas, TX",
     "description": "Get expert appraisals for sterling silver sets & flatware. Enjoy transparent valuations & same-day cash offers. Contact us for a free quote!",
-    "eyebrow": "Carrollton's Trusted Gold Wholesale Dealer",
+    "eyebrow": "Dallas's Trusted Gold Wholesale Dealer",
     "h1": "Sterling Silver Sets",
     "intro": [
       "AK Gold & Silver provides professional appraisals and buying services for sterling silver sets, silverware, flatware, serving pieces, and other valuable silver items. We evaluate sterling silver based on purity, weight, markings, condition, and current silver market pricing to provide a transparent valuation."
@@ -196,7 +196,7 @@ export const servicePages: ServicePageContent[] = [
       "h2": "Expert Sterling Silver Exchange Services",
       "paragraphs": [
         "Sterling silver sets can contain substantial precious-metal value, particularly when they include complete flatware collections, serving pieces, or other items made from genuine sterling silver. AK Gold & Silver carefully examines each piece and its markings to determine its silver content, weight, and current market value.",
-        "Whether you inherited a silverware collection, have an unwanted set, or are managing an estate, our Carrollton office provides a private setting for a professional sterling silver appraisal. You can receive a no-obligation valuation, review your offer, and receive cash the same day if you choose to sell."
+        "Whether you inherited a silverware collection, have an unwanted set, or are managing an estate, our Carrollton and Highland Village locations provide a private setting for a professional sterling silver appraisal. You can receive a no-obligation valuation, review your offer, and receive cash the same day if you choose to sell."
       ],
       "cards": [
         {
@@ -209,7 +209,7 @@ export const servicePages: ServicePageContent[] = [
         },
         {
           "title": "Private Appraisals",
-          "text": "Discreet, no-obligation service in Carrollton."
+          "text": "Discreet, no-obligation service in Dallas."
         }
       ]
     },
@@ -269,18 +269,18 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     "slug": "luxury-watches",
-    "title": "Luxury Watches | AK Gold & Silver | Carrollton, TX",
+    "title": "Luxury Watches | AK Gold & Silver | Dallas, TX",
     "description": "Get professional appraisals for luxury watches, including Rolex. Enjoy transparent valuations & same-day cash offers. Contact us today!",
-    "eyebrow": "Carrollton's Trusted Gold Wholesale Dealer",
+    "eyebrow": "Dallas's Trusted Gold Wholesale Dealer",
     "h1": "Luxury Watches",
     "intro": [
-      "AK Gold & Silver provides professional appraisals and buying services for authentic Rolex and other luxury timepieces. Our Carrollton luxury watch buyers evaluate each watch based on authenticity, brand, model, condition, materials, completeness, and current market demand to provide a transparent valuation."
+      "AK Gold & Silver provides professional appraisals and buying services for authentic Rolex and other luxury timepieces. Our Dallas luxury watch buyers evaluate each watch based on authenticity, brand, model, condition, materials, completeness, and current market demand to provide a transparent valuation."
     ],
     "overview": {
       "h2": "Expert Luxury Watch Exchange Services",
       "paragraphs": [
         "Luxury watches can represent significant value, but determining what a timepiece is worth requires more than simply identifying the brand. AK Gold & Silver carefully evaluates authentic Rolex and other luxury watches by considering factors such as model, condition, materials, markings, accessories, documentation, and current market conditions.",
-        "Whether you're selling a single luxury watch, evaluating an inherited timepiece, or handling a collection, our Carrollton office provides a private, professional setting for an appraisal. You'll receive a clear valuation with no obligation to sell, and accepted offers can be paid in cash the same day."
+        "Whether you're selling a single luxury watch, evaluating an inherited timepiece, or handling a collection, our Carrollton and Highland Village locations provide a private, professional setting for an appraisal. You'll receive a clear valuation with no obligation to sell, and accepted offers can be paid in cash the same day."
       ],
       "cards": [
         {
@@ -293,7 +293,7 @@ export const servicePages: ServicePageContent[] = [
         },
         {
           "title": "Secure Transactions",
-          "text": "Discreet, no-obligation service in Carrollton."
+          "text": "Discreet, no-obligation service in Dallas."
         }
       ]
     },

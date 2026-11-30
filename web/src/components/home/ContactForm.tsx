@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { contactSection, formFields, formServiceOptions } from "@/lib/site";
+import { contactSection, formFields, formServiceOptions, locations } from "@/lib/site";
 
 const input =
   "h-10 w-full rounded-card border border-line bg-white px-2.5 text-[16px] text-black placeholder:text-black/70";
@@ -51,6 +51,16 @@ export default function ContactForm() {
         {formServiceOptions.map((o) => (
           <option key={o} value={o}>
             {o}
+          </option>
+        ))}
+      </select>
+      <select name="location" required defaultValue="" aria-label={formFields.location.label} className={input}>
+        <option value="" disabled>
+          {formFields.location.placeholder}
+        </option>
+        {locations.map((l) => (
+          <option key={l.name} value={l.name}>
+            {l.name}
           </option>
         ))}
       </select>

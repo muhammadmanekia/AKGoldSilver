@@ -6,7 +6,7 @@ import MobileNav from "./MobileNav";
 
 export default function Header() {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 flex h-[var(--header-h)] items-center justify-between bg-black px-5 md:px-10 md:pb-[15px] md:pt-[30px]">
+    <header className="fixed inset-x-0 top-0 z-50 flex h-[var(--header-h)] items-center justify-between border-b border-line bg-surface px-5 md:px-10 md:pb-[15px] md:pt-[30px]">
       <Link href="/" className="shrink-0">
         <Image
           src={images.logo}
@@ -27,7 +27,7 @@ export default function Header() {
       </nav>
 
       <div className="hidden items-center gap-6 md:flex">
-        <a href={contact.phoneHref} className="text-[16px] text-gold">
+        <a href={contact.phoneHref} className="text-[16px] text-gold-ink">
           {contact.phone}
         </a>
         <Link

@@ -61,7 +61,7 @@ export default function MobileNav() {
         aria-controls={drawerId}
         ref={hamburgerRef}
         onClick={() => setOpen(true)}
-        className="flex h-10 w-10 items-center justify-center text-gold"
+        className="flex h-10 w-10 items-center justify-center text-gold-ink"
       >
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
           <path d="M3 6h18M3 12h18M3 18h18" />
@@ -83,7 +83,7 @@ export default function MobileNav() {
         aria-label="Menu"
         aria-hidden={!open}
         inert={!open}
-        className={`fixed right-0 top-0 z-[70] flex h-full w-[80vw] max-w-[320px] flex-col bg-black transition-transform duration-300 ${
+        className={`fixed right-0 top-0 z-[70] flex h-full w-[80vw] max-w-[320px] flex-col bg-surface transition-transform duration-300 ${
           open ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -92,14 +92,14 @@ export default function MobileNav() {
           aria-label="close menu"
           ref={closeRef}
           onClick={close}
-          className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center text-cream"
+          className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center text-ink"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
             <path d="M5 5l14 14M19 5 5 19" />
           </svg>
         </button>
         <nav className="flex-1 px-6 pt-20">
-          <ul className="flex flex-col gap-6 text-[18px] text-cream">
+          <ul className="flex flex-col gap-6 text-[18px] text-ink">
             {nav.map((item) => (
               <li key={item.label}>
                 {item.children ? (
@@ -114,7 +114,7 @@ export default function MobileNav() {
                       <ChevronDown className={expanded === item.label ? "rotate-180" : ""} />
                     </button>
                     {expanded === item.label && (
-                      <ul className="mt-4 flex flex-col gap-4 pl-4 text-[16px] text-muted">
+                      <ul className="mt-4 flex flex-col gap-4 pl-4 text-[16px] text-ink-muted">
                         {item.href !== "#" && (
                           <li>
                             <Link href={item.href} onClick={close}>{item.label}</Link>

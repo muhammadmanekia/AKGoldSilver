@@ -17,7 +17,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Gold & Jewelry Exchange | AK Gold & Silver | Carrollton, TX",
+  title: "Gold & Jewelry Exchange | AK Gold & Silver | Dallas, TX",
   description:
     "Sell your gold, jewelry & watches with confidence. Get honest valuations & immediate payment. Contact us today!",
 };

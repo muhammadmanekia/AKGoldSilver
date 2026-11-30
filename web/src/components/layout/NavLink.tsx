@@ -11,7 +11,7 @@ export default function NavLink({ href, className = "", children, ...rest }: Com
     <Link
       href={href}
       aria-current={active ? "page" : undefined}
-      className={`${className} ${active ? "text-gold!" : ""}`}
+      className={`${className} ${active ? "text-gold-ink!" : ""}`}
       {...rest}
     >
       {active ? <span className="border-b-2 border-gold pb-0.5">{children}</span> : children}

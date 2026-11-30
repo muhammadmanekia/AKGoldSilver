@@ -3,9 +3,9 @@ import ContactHero from "@/components/contact/ContactHero";
 import FaqContact from "@/components/home/FaqContact";
 
 export const metadata: Metadata = {
-  title: "Contact | AK Gold & Silver | Carrollton",
+  title: "Contact | AK Gold & Silver | Dallas",
   description:
-    "Contact AK Gold & Silver in Carrollton, TX for a private, no-obligation appraisal of gold jewelry, precious metals, sterling silver, bullion, or luxury watches.",
+    "Contact AK Gold & Silver in Dallas, TX for a private, no-obligation appraisal of gold jewelry, precious metals, sterling silver, bullion, or luxury watches.",
 };
 
 export default function ContactPage() {

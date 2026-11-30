@@ -6,7 +6,7 @@ import type { nav } from "@/lib/site";
 import { ChevronDown } from "./Icons";
 import NavLink from "./NavLink";
 
-const linkClass = "block px-3 py-2 text-[16px] font-medium text-cream";
+const linkClass = "block px-3 py-2 text-[16px] font-medium text-ink";
 
 export default function DesktopNavItem({ item }: { item: (typeof nav)[number] }) {
   const [hovered, setHovered] = useState(false);
@@ -59,7 +59,7 @@ export default function DesktopNavItem({ item }: { item: (typeof nav)[number] })
         >
           {item.children.map((c) => (
             <li key={c.href} className="border-b border-[#e5e5e5] last:border-b-0">
-              <Link href={c.href} className="block px-4 py-3 text-[15px] text-[#333] hover:text-gold">
+              <Link href={c.href} className="block px-4 py-3 text-[15px] text-[#333] hover:text-gold-ink">
                 {c.label}
               </Link>
             </li>

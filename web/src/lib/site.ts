@@ -8,13 +8,15 @@ export const contact = {
   email: "panjetan110inc@gmail.com",
   emailHref: "mailto:panjetan110inc@gmail.com",
   addressName: "AK Gold & Silver",
-  street: "2640 Old Denton Rd #262",
-  cityStateZip: "Carrollton, TX 75007",
-  address: "2640 Old Denton Rd #262, Carrollton, TX 75007",
   responseNote: "We usually respond within one business day.",
   mapEmbedUrl:
     "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d707.973875435071!2d-96.9104842295429!3d32.98101717028943!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c2580f4485075%3A0x3886a482c9c65ba!2sAK%20Gold%20%26%20Silver%20Wholesale!5e1!3m2!1sen!2sus!4v1790085485296!5m2!1sen!2sus",
 } as const;
+
+export const locations = [
+  { name: "Carrollton", street: "2640 Old Denton Rd #262", cityStateZip: "Carrollton, TX 75007" },
+  { name: "Highland Village", street: "2570 Justin Rd, Suite 135", cityStateZip: "Highland Village, TX 75077" },
+] as const;
 
 export const hours = {
   days: "Mon - Sun",
@@ -78,11 +80,11 @@ export const nav: NavItem[] = [
 ];
 
 export const hero = {
-  eyebrow: "Carrollton's Trusted Gold Wholesale Dealer",
-  title: "Top Gold & Jewelry Exchange Services In Carrollton, TX.",
+  eyebrow: "Dallas's Trusted Gold Wholesale Dealer",
+  title: "Top Gold & Jewelry Exchange Services In Dallas, TX.",
   brand: "AK Gold & Silver",
-  body: ", providing the best gold & jewelry exchange services in Carrollton, TX and the surrounding area.",
-  serving: "Serving Carrollton & Surrounding Areas",
+  body: ", providing the best gold & jewelry exchange services in Dallas, TX and the surrounding area.",
+  serving: "Serving Dallas & Surrounding Areas",
   image: "/images/hero.jpeg",
   primaryCta: { label: "Contact Us", href: "/contact" },
   callCta: `Call ${contact.phone}`,
@@ -116,7 +118,7 @@ export const statsDurationMs = 1000;
 
 export const serviceArea = {
   eyebrow: "SERVICE AREA",
-  title: "Proudly Serving Carrollton & Surrounding Areas",
+  title: "Proudly Serving Dallas & Surrounding Areas",
   paragraph:
     "At AK Gold & Silver, we provide transparent valuations and top market payouts for your precious metals, jewelry, and luxury timepieces. Visit our secure location for a free, no-obligation appraisal and walk out with immediate payment.",
   features: [
@@ -186,7 +188,7 @@ export const faqs = [
   {
     question: "Do I need an appointment for an appraisal?",
     answer:
-      "Appointments are not required, but you can visit our Carrollton office for a private, professional, no-obligation appraisal of your valuables.",
+      "Appointments are not required, but you can visit our Carrollton and Highland Village locations for a private, professional, no-obligation appraisal of your valuables.",
   },
   {
     question: "Do you buy luxury watches?",
@@ -211,7 +213,7 @@ export const contactSection = {
   intro: "Have a question or ready to get started? Fill out the form and we'll get back to you as soon as possible.",
   callLabel: "Call Us",
   emailLabel: "Email Us",
-  locationLabel: "Our Location",
+  locationLabel: "Our Locations",
   privacy: "Your information is secure and will never be shared.",
   submitLabel: "Send Message",
   success: { title: "Thank you for contacting us.", text: "We will get back to you as soon as possible." },
@@ -231,6 +233,7 @@ export const formFields = {
   phone: { label: "Phone", placeholder: "Phone" },
   email: { label: "Email", placeholder: "Email" },
   service: { label: "What Service?", placeholder: "Service Needed" },
+  location: { label: "Location", placeholder: "Preferred Location" },
   date: { label: "Preferred Appointment Date" },
   time: { label: "Preferred Appointment Time" },
   description: { label: "Short Description", placeholder: "How can we help you?" },

@@ -3,7 +3,7 @@ import FaqContact from "@/components/home/FaqContact";
 import PolicyDoc from "@/components/pages/PolicyDoc";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | AK Gold & Silver | Carrollton, TX",
+  title: "Privacy Policy | AK Gold & Silver | Dallas, TX",
   description:
     "Learn how we protect your personal information. Review our data collection practices & user rights in our Privacy Policy.",
 };

@@ -1,13 +1,14 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { POST } from "../../app/api/contact/route";
 import { validateContact } from "../contact";
-import { formServiceOptions } from "../site";
+import { formServiceOptions, locations } from "../site";
 
 const valid = {
   name: "Jane",
   phone: "555-1234",
   email: "jane@example.com",
   service: formServiceOptions[0],
+  location: locations[0].name,
   date: "",
   time: "",
   description: "Hello",
@@ -27,7 +28,7 @@ describe("validateContact", () => {
     if (r.ok) expect(r.data.name).toBe("Jane");
   });
 
-  it.each(["name", "phone", "email", "service"])("rejects missing %s", (key) => {
+  it.each(["name", "phone", "email", "service", "location"])("rejects missing %s", (key) => {
     expect(validateContact({ ...valid, [key]: "" }).ok).toBe(false);
     const rest: Record<string, string> = { ...valid };
     delete rest[key];
@@ -36,6 +37,10 @@ describe("validateContact", () => {
 
   it("rejects unknown service", () => {
     expect(validateContact({ ...valid, service: "Nope" }).ok).toBe(false);
+  });
+
+  it("rejects unknown location", () => {
+    expect(validateContact({ ...valid, location: "Nope" }).ok).toBe(false);
   });
 
   it("rejects bad email", () => {

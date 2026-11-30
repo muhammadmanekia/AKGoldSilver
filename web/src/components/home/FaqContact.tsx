@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { contact, contactSection, faqSection, faqs, hours } from "@/lib/site";
+import { contact, contactSection, faqSection, faqs, hours, locations } from "@/lib/site";
 import ContactForm from "./ContactForm";
 import Faq from "./Faq";
 
@@ -50,11 +50,13 @@ export default function FaqContact() {
             </a>
             <p className="mt-2">{contact.responseNote}</p>
             <p className="mt-6 text-[16px] font-bold text-ink">{contactSection.locationLabel}</p>
-            <p className="mt-2">
-              {contact.street}
-              <br />
-              {contact.cityStateZip}
-            </p>
+            {locations.map((l) => (
+              <p key={l.name} className="mt-2">
+                {l.street}
+                <br />
+                {l.cityStateZip}
+              </p>
+            ))}
           </div>
           <div className="rounded-card border border-line p-4">
             <ContactForm />

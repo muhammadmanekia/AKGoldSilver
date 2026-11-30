@@ -1,11 +1,12 @@
 import { Resend } from "resend";
-import { contact, formServiceOptions, siteName } from "./site";
+import { contact, formServiceOptions, locations, siteName } from "./site";
 
 export type ContactInput = {
   name: string;
   phone: string;
   email: string;
   service: string;
+  location: string;
   date: string;
   time: string;
   description: string;
@@ -17,7 +18,7 @@ const MAX = 200;
 const MAX_DESCRIPTION = 5000;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-const required = ["name", "phone", "email", "service"] as const;
+const required = ["name", "phone", "email", "service", "location"] as const;
 const optional = ["date", "time"] as const;
 
 function str(value: unknown): string {
@@ -34,6 +35,7 @@ export function validateContact(body: unknown): ValidationResult {
     phone: str(raw.phone),
     email: str(raw.email),
     service: str(raw.service),
+    location: str(raw.location),
     date: str(raw.date),
     time: str(raw.time),
     description: str(raw.description),
@@ -49,6 +51,9 @@ export function validateContact(body: unknown): ValidationResult {
   if (!EMAIL_RE.test(data.email)) return { ok: false, error: "Invalid email" };
   if (!(formServiceOptions as readonly string[]).includes(data.service)) {
     return { ok: false, error: "Invalid service" };
+  }
+  if (!locations.some((l) => l.name === data.location)) {
+    return { ok: false, error: "Invalid location" };
   }
   return { ok: true, data };
 }
@@ -73,11 +78,14 @@ export async function sendContact(data: ContactInput): Promise<void> {
     return;
   }
 
+  // validateContact guarantees the name matches a location
+  const shop = locations.find((l) => l.name === data.location)!;
   const rows: [string, string][] = [
     ["Name", data.name],
     ["Phone", data.phone],
     ["Email", data.email],
     ["Service", data.service],
+    ["Location", `${shop.street}, ${shop.cityStateZip}`],
     ["Preferred date", data.date],
     ["Preferred time", data.time],
     ["Description", data.description],

@@ -5,7 +5,7 @@ import WorkList from "@/components/pages/WorkList";
 import { recentWorkHero } from "@/lib/content/pages";
 
 export const metadata: Metadata = {
-  title: "Recent Work | AK Gold & Silver | Carrollton",
+  title: "Recent Work | AK Gold & Silver | Dallas",
   description:
     "Sell your gold, silver & luxury watches easily. Get honest valuations & immediate payment. Contact us today!",
 };

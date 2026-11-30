@@ -7,7 +7,7 @@ const copy = {
   eyebrow: hero.eyebrow,
   title: "Contact Us",
   // First sentence is verbatim from the live page; the rest is a paraphrase (live copy was not captured in full).
-  body: "Have gold jewelry, precious metals, sterling silver, bullion, or a luxury watch you'd like to have appraised? Contact us to schedule a private, no-obligation appraisal at our Carrollton, TX office.",
+  body: "Have gold jewelry, precious metals, sterling silver, bullion, or a luxury watch you'd like to have appraised? Contact us to schedule a private, no-obligation appraisal at our Carrollton and Highland Village locations.",
 };
 
 export default function ContactHero() {
