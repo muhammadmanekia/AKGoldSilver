@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="bg-surface text-ink-muted">
       <div className="grid grid-cols-1 gap-10 border-t border-line px-5 py-12 md:px-10 lg:grid-cols-[30%_1fr_auto] lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-8">
-          <Image src={images.logo} alt={siteName} width={347} height={63} className="h-auto w-[250px]" />
+          <Image src={images.logo} alt={siteName} width={960} height={304} className="h-auto w-[280px]" />
           <p className="mt-5 text-[15px] leading-6">{footer.paragraph}</p>
           <a
             href={contact.phoneHref}

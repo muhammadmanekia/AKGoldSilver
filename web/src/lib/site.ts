@@ -251,7 +251,7 @@ export const footer = {
 export const drawer = { title: "Get in touch" } as const;
 
 export const images = {
-  logo: "/images/logo.png",
+  logo: "/images/logo-ak.png",
   hero: "/images/hero.jpeg",
   whyChoose: "/images/why-choose.jpeg",
 } as const;

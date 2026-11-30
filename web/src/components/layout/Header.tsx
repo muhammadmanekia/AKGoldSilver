@@ -11,10 +11,10 @@ export default function Header() {
         <Image
           src={images.logo}
           alt={siteName}
-          width={347}
-          height={63}
+          width={960}
+          height={304}
           priority
-          className="h-auto w-[220px] md:w-[332px]"
+          className="h-auto w-[190px] md:w-[250px]"
         />
       </Link>
 
