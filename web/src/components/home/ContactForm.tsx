@@ -4,8 +4,8 @@ import { useState, type FormEvent } from "react";
 import { contactSection, formFields, formServiceOptions } from "@/lib/site";
 
 const input =
-  "h-10 w-full rounded-card border border-panel bg-white px-2.5 text-[16px] text-black placeholder:text-black/70";
-const label = "mb-1 block text-[14px] text-cream";
+  "h-10 w-full rounded-card border border-line bg-white px-2.5 text-[16px] text-black placeholder:text-black/70";
+const label = "mb-1 block text-[14px] text-ink";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
@@ -30,9 +30,9 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div role="status" className="py-8 text-center text-cream">
+      <div role="status" className="py-8 text-center text-ink">
         <p className="text-[18px] font-medium">{contactSection.success.title}</p>
-        <p className="mt-1 text-muted">{contactSection.success.text}</p>
+        <p className="mt-1 text-ink-muted">{contactSection.success.text}</p>
       </div>
     );
   }
@@ -73,7 +73,7 @@ export default function ContactForm() {
         aria-label={formFields.description.label}
         placeholder={formFields.description.placeholder}
         rows={4}
-        className="w-full rounded-card border border-panel bg-white p-2.5 text-[16px] text-black placeholder:text-black/70"
+        className="w-full rounded-card border border-line bg-white p-2.5 text-[16px] text-black placeholder:text-black/70"
       />
       <button
         type="submit"
@@ -83,12 +83,12 @@ export default function ContactForm() {
         {contactSection.submitLabel}
       </button>
       {status === "error" && (
-        <div role="alert" className="text-center text-[14px] text-cream">
+        <div role="alert" className="text-center text-[14px] text-ink">
           <p className="font-medium">{contactSection.error.title}</p>
-          <p className="text-muted">{contactSection.error.text}</p>
+          <p className="text-ink-muted">{contactSection.error.text}</p>
         </div>
       )}
-      <p className="text-center text-[13px] text-muted">{contactSection.privacy}</p>
+      <p className="text-center text-[13px] text-ink-muted">{contactSection.privacy}</p>
     </form>
   );
 }

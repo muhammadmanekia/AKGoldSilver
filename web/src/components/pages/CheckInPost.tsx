@@ -7,7 +7,7 @@ export default function CheckInPost() {
   return (
     <TwoColumn image="/images/page-checkin.jpg" alt={checkIn.title}>
       <SectionHeading eyebrow={checkInSection.eyebrow} title={checkIn.title} align="left" />
-      <p className="mt-8 text-[16px] leading-7 text-cream">{checkIn.summary}</p>
+      <p className="mt-8 text-[16px] leading-7 text-ink">{checkIn.summary}</p>
       <FeatureBlocks />
     </TwoColumn>
   );

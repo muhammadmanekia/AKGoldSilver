@@ -8,14 +8,20 @@
   --color-muted: #c9c6bc;
   --color-dark-text: #463939;
   --color-map-panel: #1a1a1a;
+  --color-surface: #ffffff;
+  --color-card: #f4f0e6;
+  --color-ink: #090909;
+  --color-ink-muted: #4a4740;
+  --color-line: #e4ded0;
+  --color-gold-ink: #8a6d2b;
   --font-sans: var(--font-dm-sans), sans-serif;
   --font-heading: var(--font-sora), sans-serif;
   --radius-card: 15px;
 }
 
 body {
-  background: #090909;
-  color: #f4f0e6;
+  background: #ffffff;
+  color: #090909;
   font-family: var(--font-dm-sans), sans-serif;
   font-size: 16px;
 }

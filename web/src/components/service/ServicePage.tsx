@@ -10,8 +10,8 @@ const featureIcons = [DiamondIcon, HandshakeIcon, ThumbsUpIcon];
 function Heading({ eyebrow, title }: { eyebrow: string; title: string }) {
   return (
     <div>
-      <p className="text-[16px] font-medium uppercase text-gold">{eyebrow}</p>
-      <h2 className="mt-3 font-heading text-[30px] font-medium leading-[1.2] text-cream">{title}</h2>
+      <p className="text-[16px] font-medium uppercase text-gold-ink">{eyebrow}</p>
+      <h2 className="mt-3 font-heading text-[30px] font-medium leading-[1.2] text-ink">{title}</h2>
       <div className="mt-4 h-0.5 w-10 bg-gold" />
     </div>
   );
@@ -19,7 +19,7 @@ function Heading({ eyebrow, title }: { eyebrow: string; title: string }) {
 
 function Paragraphs({ items }: { items: string[] }) {
   return (
-    <div className="mt-6 space-y-4 text-[16px] leading-[26px] text-muted">
+    <div className="mt-6 space-y-4 text-[16px] leading-[26px] text-ink-muted">
       {items.map((p) => (
         <p key={p}>{p}</p>
       ))}
@@ -33,10 +33,10 @@ function Features({ items }: { items: ServiceEntry[] }) {
       {items.map((e, i) => {
         const Icon = featureIcons[i % featureIcons.length];
         return (
-          <li key={e.title} className="sm:border-l sm:border-white/15 sm:px-5 sm:first:border-l-0 sm:first:pl-0 sm:last:pr-0">
-            <Icon className="h-8 w-8 text-gold" />
-            <h3 className="mt-3 text-[16px] font-bold text-cream">{e.title}</h3>
-            <p className="mt-1 text-[14px] leading-[22px] text-muted">{e.text}</p>
+          <li key={e.title} className="sm:border-l sm:border-line sm:px-5 sm:first:border-l-0 sm:first:pl-0 sm:last:pr-0">
+            <Icon className="h-8 w-8 text-gold-ink" />
+            <h3 className="mt-3 text-[16px] font-bold text-ink">{e.title}</h3>
+            <p className="mt-1 text-[14px] leading-[22px] text-ink-muted">{e.text}</p>
           </li>
         );
       })}
@@ -50,8 +50,8 @@ function Checklist({ items }: { items: ServiceEntry[] }) {
       {items.map((e) => (
         <li key={e.title} className="flex items-start gap-3 text-[16px] leading-[26px]">
           <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gold text-dark-text"><CheckIcon className="h-4 w-4" /></span>
-          <span className="text-muted">
-            <strong className="font-bold text-cream">{e.title}</strong> — {e.text}
+          <span className="text-ink-muted">
+            <strong className="font-bold text-ink">{e.title}</strong> — {e.text}
           </span>
         </li>
       ))}
@@ -67,7 +67,7 @@ function Photo({ src }: { src: string }) {
   );
 }
 
-const section = "bg-black px-5 py-[60px] md:px-10";
+const section = "bg-surface px-5 py-[60px] md:px-10";
 const inner = "grid items-center gap-10 lg:grid-cols-2 lg:gap-16";
 
 export default function ServicePage({ page }: { page: ServicePageContent }) {

@@ -11,7 +11,7 @@ export default function Faq() {
       {faqs.map((f, i) => {
         const isOpen = open === i;
         return (
-          <div key={f.question} className="border-b border-white/10">
+          <div key={f.question} className="border-b border-line">
             <h3>
               <button
                 type="button"
@@ -19,7 +19,7 @@ export default function Faq() {
                 aria-expanded={isOpen}
                 aria-controls={`faq-a-${i}`}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex w-full cursor-pointer items-center justify-between gap-4 px-2.5 py-4 text-left font-heading text-[15px] font-medium text-gold"
+                className="flex w-full cursor-pointer items-center justify-between gap-4 px-2.5 py-4 text-left font-heading text-[15px] font-medium text-gold-ink"
               >
                 {f.question}
                 <span aria-hidden className="shrink-0 text-[22px] font-normal leading-none">
@@ -35,7 +35,7 @@ export default function Faq() {
               style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
             >
               <div className="overflow-hidden">
-                <p className="px-2.5 pb-4 text-[15px] leading-6 text-muted">{f.answer}</p>
+                <p className="px-2.5 pb-4 text-[15px] leading-6 text-ink-muted">{f.answer}</p>
               </div>
             </div>
           </div>

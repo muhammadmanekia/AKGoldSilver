@@ -80,7 +80,7 @@ export default function ReviewsSlider() {
             <div
               key={i}
               aria-hidden={isClone || undefined}
-              className="flex shrink-0 flex-col justify-center overflow-hidden border-r border-white/10 px-5 last:border-r-0"
+              className="flex shrink-0 flex-col justify-center overflow-hidden border-r border-line px-5 last:border-r-0"
               style={{ width: `${100 / slides.length}%` }}
             >
               <ReviewCard {...r} />
