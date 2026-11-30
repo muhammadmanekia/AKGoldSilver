@@ -2,3 +2,8 @@
   base = "web"
   command = "npm run build"
   publish = ".next"
+
+# Netlify's Next.js adapter: renders pages and runs /api/contact as functions.
+# Without it .next is uploaded as plain files and every URL 404s.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
